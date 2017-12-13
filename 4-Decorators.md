@@ -25,7 +25,7 @@ Name | Value
 CHYLE_DECORATORS_CUSTOMAPI_KEYS_*_DESTKEY | A name for the key which will receive the extracted value
 CHYLE_DECORATORS_CUSTOMAPI_KEYS_*_FIELD | The field to extract from your custom api response payload, use dot notation to extract a deep value (eg: "fields.summary")
 
-#### Jira issue api
+# Jira issue api
 
 Have a look to the [api documentation](https://docs.atlassian.com/jira/REST/cloud/#api/2/issue-getIssue) to know what you can fetch from this api.
 First, you need to use an extractor to define a "jiraIssueId" key to extract jira issue id, let's consider our id is in commit message we would add as environment variable.
@@ -51,7 +51,7 @@ Name | Value
 CHYLE_DECORATORS_JIRAISSUE_KEYS_*_DESTKEY | A name for the key which will receive the extracted value
 CHYLE_DECORATORS_JIRAISSUE_KEYS_*_FIELD | The field to extract from jira api response payload, use dot notation to extract a deep value (eg: "fields.summary")
 
-#### Github issue api
+# Github issue api
 
 You can get pull request datas or issue datas from this decorator as described in [api documentation](https://developer.github.com/v3/issues/#get-a-single-issue).
 First, you need to use an extractor to define a "githubIssueId" key to extract github issue id, let's consider our id is in commit message we would add as environment variable.
@@ -76,7 +76,7 @@ Name | Value
 CHYLE_DECORATORS_GITHUBISSUE_KEYS_*_DESTKEY | A name for the key which will receive the extracted value
 CHYLE_DECORATORS_GITHUBISSUE_KEYS_*_FIELD | The field to extract from github issue api response payload, use dot notation to extract a deep value (eg: "fields.summary")
 
-#### Shell
+# Shell
 
 You can pipe any shell commands on every commit datas through this decorator.
 
@@ -89,7 +89,7 @@ CHYLE_DECORATORS_SHELL_*_ORIGKEY | A field from which you want to use the conten
 CHYLE_DECORATORS_SHELL_*_DESTKEY | A name for the key which will receive the extracted value
 
 
-#### Environment variable
+# Environment variable
 
 This decorator dump an environment variable in metadatas changelog section.
 
