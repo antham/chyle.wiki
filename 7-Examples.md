@@ -10,7 +10,7 @@ We will use this repository : [https://github.com/antham/test-git](https://githu
 
 ---
 
-### Get a JSON ouput of all merge commits
+# Get a JSON ouput of all merge commits
 
 commands :
 
@@ -56,7 +56,7 @@ output :
 }
 ```
 
-### Get a markdown ouput of merge and regular commits
+# Get a markdown ouput of merge and regular commits
 
 commands :
 
@@ -89,7 +89,7 @@ e0a746c906fba7e2462f5717322b9eb55aca3943 => **Whatever** *(antham - 2017-05-29 0
 8fdfae00cbcc66936113a60f5146d110f2ba3c28 => **Merge pull request #1 from antham/test** *(Anthony HAMON - 2017-05-29 02:08:37)*
 ```
 
-### Get a JSON ouput of all merge commits and contact github issue api to enrich payload
+# Get a JSON ouput of all merge commits and contact github issue api to enrich payload
 
 commands :
 
