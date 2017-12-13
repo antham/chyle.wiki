@@ -150,7 +150,7 @@ output :
 }
 ```
 
-### Populate a release in github from CircleCI
+# Populate a release in github from CircleCI
 
 Let's create a script release.sh
 
