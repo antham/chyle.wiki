@@ -6,4 +6,4 @@ CHYLE_EXTRACTORS_*_ORIGKEY | A commit field from which we want to extract datas 
 CHYLE_EXTRACTORS_*_DESTKEY | A name for the key which will receive the extracted value
 CHYLE_EXTRACTORS_*_REG | A regexp used to extract a data
 
-_You need to define those 3 values in order to set an extractor, replace * with a name convenient to you._
+You need to define those 3 values in order to set an extractor, replace * with a name convenient to you.
