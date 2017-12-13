@@ -1,6 +1,6 @@
 Decorators enrich your changelog with datas.
 
-#### Custom api decorator
+# Custom api decorator
 
 You can fetch a custom api to fetch any data.
 First you need to define an id that will be added when calling your api.
