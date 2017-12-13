@@ -11,7 +11,7 @@ CHYLE_EXTRACTORS_CUSTOMAPIID_ORIGKEY | Field from which you you want to extract 
 CHYLE_EXTRACTORS_CUSTOMAPIID_DESTKEY | customApiId
 CHYLE_EXTRACTORS_CUSTOMAPIID_REG | A regexp to extract the id
 
-_You need to define a token header that will be given when calling your api and an url endpoint._
+You need to define a token header that will be given when calling your api and an url endpoint.
 
 Name | Value
 ------------ | -------------
@@ -36,7 +36,7 @@ CHYLE_EXTRACTORS_JIRAISSUEID_ORIGKEY | Field from which you you want to extract 
 CHYLE_EXTRACTORS_JIRAISSUEID_DESTKEY | jiraIssueId
 CHYLE_EXTRACTORS_JIRAISSUEID_REG | A regexp to extract jira issue id
 
-_You need to define jira credentials and endpoint._
+You need to define jira credentials and endpoint.
 
 Name | Value
 ------------ | -------------
