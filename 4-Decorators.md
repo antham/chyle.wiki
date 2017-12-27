@@ -7,7 +7,7 @@ First you need to define an id that will be added when calling your api.
 
 Name | Value
 ------------ | -------------
-CHYLE_EXTRACTORS_CUSTOMAPIID_ORIGKEY | Field from which you you want to extract the id
+CHYLE_EXTRACTORS_CUSTOMAPIID_ORIGKEY | Commit field where your custom api id is located
 CHYLE_EXTRACTORS_CUSTOMAPIID_DESTKEY | customApiId
 CHYLE_EXTRACTORS_CUSTOMAPIID_REG | A regexp to extract the id
 
@@ -23,7 +23,7 @@ To extract data, you need to define everytime both a "DESTKEY" key and a "FIELD"
 Name | Value
 ------------ | ------------
 CHYLE_DECORATORS_CUSTOMAPI_KEYS_*_DESTKEY | A name for the key which will receive the extracted value
-CHYLE_DECORATORS_CUSTOMAPI_KEYS_*_FIELD | The field to extract from your custom api response payload, use dot notation to extract a deep value (eg: "fields.summary")
+CHYLE_DECORATORS_CUSTOMAPI_KEYS_*_FIELD | The field to extract from your custom api response payload, use dot notation to extract a nested value (eg: "fields.summary")
 
 # Jira issue api
 
@@ -32,9 +32,9 @@ First, you need to use an extractor to define a "jiraIssueId" key to extract jir
 
 Name | Value
 ------------ | -------------
-CHYLE_EXTRACTORS_JIRAISSUEID_ORIGKEY | Field from which you you want to extract the jira issue id
+CHYLE_EXTRACTORS_JIRAISSUEID_ORIGKEY | Commit field where your jira issue id is located
 CHYLE_EXTRACTORS_JIRAISSUEID_DESTKEY | jiraIssueId
-CHYLE_EXTRACTORS_JIRAISSUEID_REG | A regexp to extract jira issue id
+CHYLE_EXTRACTORS_JIRAISSUEID_REG | A regexp to extract the jira issue id
 
 You need to define jira credentials and endpoint.
 
@@ -49,7 +49,7 @@ To extract data, you need to define everytime both a "DESTKEY" key and a "FIELD"
 Name | Value
 ------------ | ------------
 CHYLE_DECORATORS_JIRAISSUE_KEYS_*_DESTKEY | A name for the key which will receive the extracted value
-CHYLE_DECORATORS_JIRAISSUE_KEYS_*_FIELD | The field to extract from jira api response payload, use dot notation to extract a deep value (eg: "fields.summary")
+CHYLE_DECORATORS_JIRAISSUE_KEYS_*_FIELD | The field to extract from jira api response payload, use dot notation to extract a nested value (eg: "fields.summary" will retrieve the summary of a jira issue)
 
 # Github issue api
 
@@ -58,7 +58,7 @@ First, you need to use an extractor to define a "githubIssueId" key to extract g
 
 Name | Value
 ------------ | -------------
-CHYLE_EXTRACTORS_GITHUBISSUEID_ORIGKEY | Field from which you you want to extract the github issue id
+CHYLE_EXTRACTORS_GITHUBISSUEID_ORIGKEY | Commit field where your github issue id is located
 CHYLE_EXTRACTORS_GITHUBISSUEID_DESTKEY | githubIssueId
 CHYLE_EXTRACTORS_GITHUBISSUEID_REG | A regexp to extract the github issue id
 
@@ -74,7 +74,7 @@ To extract data, you need to define everytime both a "DESTKEY" key and a "FIELD"
 Name | Value
 ------------ | ------------
 CHYLE_DECORATORS_GITHUBISSUE_KEYS_*_DESTKEY | A name for the key which will receive the extracted value
-CHYLE_DECORATORS_GITHUBISSUE_KEYS_*_FIELD | The field to extract from github issue api response payload, use dot notation to extract a deep value (eg: "fields.summary")
+CHYLE_DECORATORS_GITHUBISSUE_KEYS_*_FIELD | The field to extract from github issue api response payload, use dot notation to extract a nested value (eg: "user.id" will retrieve the user who created the issue)
 
 # Shell
 
@@ -98,4 +98,4 @@ You need to define everytime both an "VALUE" key and a "DESTKEY" key, replace * 
 Name | Value
 ------------ | -------------
 CHYLE_DECORATORS_ENV_*_VARNAME | Environment variable name to dump in metadatas
-CHYLE_DECORATORS_ENV_*_DESTKEY | The name of the key where to store dumped value in metadatas
+CHYLE_DECORATORS_ENV_*_DESTKEY | The name of the key where to store the dumped value in metadatas
